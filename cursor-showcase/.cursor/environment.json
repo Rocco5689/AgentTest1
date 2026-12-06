@@ -1,0 +1,5 @@
+{
+  "name": "AgentTest1",
+  "install": "[ ! -d '/agent/repos/AgentTest1' ] || cd '/agent/repos/AgentTest1' || exit $?\ncd cursor-showcase\nnpm ci",
+  "start": ""
+}
